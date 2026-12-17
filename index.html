@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio 2027</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Figtree:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><div><b><span id="cnt">0</span>%</b><small>Loading portfolio</small></div></div>
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav class="menu" id="menu" aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+<header class="hero">
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#top">PORTFOLIO 2027<b>.</b></a>
+      
+    </nav>
+    <div class="hero-body" id="top">
+      <h1 id="title"><span>Brands</span><span>that hit</span><span>different</span></h1>
+      <div class="lead">
+        <p>We design identities, websites and events that people remember long after they've scrolled past or gone home.</p>
+        <a class="btn" href="#contact">Start a project</a>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="over">
+<div class="ticker" aria-hidden="true"><div><span>Branding ✦ Websites ✦ Events ✦ Motion ✦ Print ✦</span><span>Branding ✦ Websites ✦ Events ✦ Motion ✦ Print ✦</span></div></div>
+
+<main class="wrap">
+<section id="services">
+  <div class="head"><h2>Three things, done properly</h2><p>Pick one, or let them work together so your brand looks like itself everywhere.</p></div>
+  <div class="stack">
+    <article class="panel"><h3>Websites and digital</h3><div><p>Fast, responsive sites with movement that helps people find their way.</p><ul><li>UX and UI</li><li>Development</li><li>Copywriting</li><li>Animation</li></ul></div></article>
+    <article class="panel"><h3>Brand identity</h3><div><p>A look and a voice your team can use without guessing.</p><ul><li>Logo</li><li>Colour and type</li><li>Brand guide</li><li>Print</li></ul></div></article>
+    <article class="panel"><h3>Event design</h3><div><p>From the invitation to the stage backdrop, one story all night.</p><ul><li>Concept</li><li>Signage</li><li>Stage visuals</li><li>Motion</li></ul></div></article>
+  </div>
+</section>
+
+<section id="work">
+  <div class="head"><h2>Selected work</h2><p>These are sample projects to show the layout. Swap in your own work and photos.</p></div>
+  <div class="work">
+    <figure><div class="art a1"><span>Teh<br>Pagi</span></div><figcaption><h3>Teh Pagi</h3><p>Sample project · Brand identity</p></figcaption></figure>
+    <figure><div class="art a2"><span>Pasar<br>Fest</span></div><figcaption><h3>Pasar Fest</h3><p>Sample project · Event design</p></figcaption></figure>
+    <figure><div class="art a3"><span>Orbit<br>Labs</span></div><figcaption><h3>Orbit Labs</h3><p>Sample project · Website</p></figcaption></figure>
+  </div>
+</section>
+
+<section id="process">
+  <div class="head"><h2>How a project runs</h2></div>
+  <ol>
+    <li><div><h3>Talk</h3><p>We learn what you sell, who buys it and what has to change.</p></div></li>
+    <li><div><h3>Shape</h3><p>You see a direction early, while it is still easy to steer.</p></div></li>
+    <li><div><h3>Make</h3><p>We design and build, with regular check-ins and no surprises.</p></div></li>
+    <li><div><h3>Launch</h3><p>We hand over the files, show your team how to use them and fix what real use turns up.</p></div></li>
+  </ol>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <div class="head"><h2>Got something in mind?</h2><p>Tell us a little about it. The form writes your message so you can copy it into email or WhatsApp.</p></div>
+    <form id="form">
+      <label>Your name<input id="name" required autocomplete="name"></label>
+      <label>What do you need?<select id="need"><option>A website</option><option>A brand identity</option><option>Event design</option><option>Not sure yet</option></select></label>
+      <label>About the project<textarea id="msg" rows="4" required></textarea></label>
+      <button class="btn" type="submit">Prepare message</button>
+      <div id="out" hidden></div>
+      <button class="btn" type="button" id="copy" hidden>Copy message</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><div class="big">Portfolio 2027</div><p>© <span id="yr">2026</span> Portfolio 2027. Placeholder content.</p></div></footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
